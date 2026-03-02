@@ -1,0 +1,214 @@
+
+/* General Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f5ebe0; /* soft brown */
+    color: #4b3b2d;
+    line-height: 1.6;
+    text-align: center;
+    padding: 20px;
+}
+
+h1,h2,h3 {
+    font-family: 'Parisienne', cursive;
+    color: #6b4f3b;
+    margin: 20px 0;
+}
+
+p { margin: 15px auto; max-width: 800px; }
+
+a { color: #6b4f3b; text-decoration: none; }
+
+/* Navigation Buttons */
+nav {
+    margin-bottom: 30px;
+}
+button {
+    background-color: #d8c1a1;
+    color: #4b3b2d;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+button:hover { background-color: #cbb292; }
+
+/* Page Sections */
+.page { display: none; animation: fadeIn 0.8s; }
+.active { display: block; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Home Photo Circular */
+.home-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #d8c1a1;
+    margin-bottom: 20px;
+}
+
+/* Photo Grids */
+.photo-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+.photo-grid img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #d8c1a1;
+}
+
+/* Project Images */
+.project-img {
+    width: 250px;
+    height: 180px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: 3px solid #d8c1a1;
+}
+
+/* Reflection & Contacts */
+.reflection-section { max-width: 800px; margin: auto; }
+
+/* Responsive */
+@media (max-width: 768px){
+    .photo-grid img, .project-img { width: 45%; height: auto; }
+}
+@media (max-width: 480px){
+    .photo-grid img, .project-img { width: 90%; height: auto; }
+}
+
+/* Body uses clean sans-serif */
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Headings & Name use elegant serif */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Center the home name */
+h1 {
+    text-align: center;
+    font-size: 3rem;
+    margin: 0.5em 0;
+    color: #4a3f35;
+}
+
+/* Navigation buttons */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 1em;
+    background-color: #a18466;
+}
+
+nav button {
+    font-family: 'Poppins', sans-serif;
+    padding: 0.5em 1em;
+    border: none;
+    background-color: #e0d7cc;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+nav button:hover {
+    background-color: #d1c4b2;
+}
+
+/* Page sections */
+.page {
+    display: none;
+    padding: 2em;
+}
+
+.page.active {
+    display: block;
+}
+
+/* Photos */
+.home-photo {
+    display: block;
+    margin: 0 auto 1em auto;
+    width: 180px;
+    border-radius: 50%;
+}
+
+.photo-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+    margin: 1em 0;
+}
+
+.photo-grid img {
+    width: 150px;
+    border-radius: 10px;
+}
+
+.project-img {
+    display: block;
+    margin: 1em auto; /* centered */
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+/* Links */
+a {
+    color: #4a3f35;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+/* Page name in the middle */
+#pageName {
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #4a3f35;
+}
+nav {
+    display: flex;
+    justify-content: center;   /* center all items horizontally */
+    align-items: center;       /* vertically center the items */
+    gap: 2em;                  /* space between previous, pageName, next */
+    padding: 1em;
+    background-color: #f9f4ef;
+}
+
+nav button {
+    font-family: 'Poppins', sans-serif;
+    padding: 0.5em 1em;
+    border: none;
+    background-color: #e0d7cc;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+nav button:hover {
+    background-color: #d1c4b2;
+}
